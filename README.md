@@ -9,7 +9,7 @@ A very simple, big-button sat nav app for Android (built for a Samsung Galaxy S2
 
 ## Install on a phone
 
-Open the [latest release](../../releases/latest) on the phone, tap **SatNav.apk**, open it, and allow installs from this source when asked. Google Maps must be installed.
+On the phone, open https://github.com/penfild01302/sat-nav/raw/main/download/SatNav.apk to download the app, open it, and allow installs from this source when asked. Google Maps must be installed.
 
 ## Offline
 

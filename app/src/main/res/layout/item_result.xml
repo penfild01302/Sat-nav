@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Button xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/BigButton"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:minHeight="88dp"
+    android:layout_marginBottom="12dp"
+    android:background="@drawable/bg_card" android:textColor="@color/ink"
+    android:textSize="20sp" android:textStyle="normal"
+    android:drawableStart="@drawable/ic_pin" android:drawablePadding="14dp"
+    android:gravity="start|center_vertical"
+    android:paddingStart="16dp" android:paddingEnd="16dp"
+    android:paddingTop="14dp" android:paddingBottom="14dp" />
